@@ -22,7 +22,7 @@ I designed this for my Week 5 project of halflife, a 10-week program where you c
 ## Keycaps
 To be printed and placed on the numberpad:
 
-<img width="481" height="502" alt="Screenshot 2026-12-15 at 10 40 41 PM" src="https://github.com/user-attachments/assets/e404e9b1-7141-4d30-95a5-eb3270a2a0a2" />
+<img width="518" height="536" alt="Screenshot 2026-12-15 at 11 11 09 PM" src="https://github.com/user-attachments/assets/9d331a1d-f350-4f82-ab55-b494486f6b9f" />
 
 
 ## BOM

@@ -19,6 +19,11 @@ I designed this for my Week 5 project of halflife, a 10-week program where you c
 ## Board
 <img width="525" height="653" alt="Screenshot 2026-11-11 at 12 52 46 PM" src="https://github.com/user-attachments/assets/e5faf124-5c80-4fe7-b4f8-4eff4f6fca2c" />
 
+## Keycaps
+To be printed and placed on the numberpad:
+<img width="481" height="502" alt="Screenshot 2026-12-15 at 10 40 41 PM" src="https://github.com/user-attachments/assets/e404e9b1-7141-4d30-95a5-eb3270a2a0a2" />
+
+
 ## BOM
 | Item | Qty | Supplier | Cost/item | Total Cost |
 |:---|:---|:---|:---|:---|

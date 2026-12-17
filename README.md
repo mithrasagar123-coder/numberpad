@@ -21,7 +21,7 @@ I designed this for my Week 5 project of halflife, a 10-week program where you c
 <img width="525" height="653" alt="Screenshot 2026-11-11 at 12 52 46 PM" src="https://github.com/user-attachments/assets/e5faf124-5c80-4fe7-b4f8-4eff4f6fca2c" />
 
 ## CAD
-Keycaps:
+Keycaps and stabilizers [made from OnShape](https://cad.onshape.com/documents/a47571424b4c814351b0be14/w/b8eb7aa614469a25d340b0cc/e/234056c35592d820598489d4?renderMode=0&uiState=6b23861687423f138abeb704):
 
 <img width="518" height="536" alt="Screenshot 2026-12-15 at 11 11 09 PM" src="https://github.com/user-attachments/assets/9d331a1d-f350-4f82-ab55-b494486f6b9f" />
 

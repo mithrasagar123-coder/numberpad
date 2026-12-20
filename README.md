@@ -23,13 +23,15 @@ I designed this for my Week 5 project of halflife, a 10-week program where you c
 <img width="520" height="631" alt="Board Overview" src="https://github.com/user-attachments/assets/3fb4ecf8-21de-4519-94da-130c418a6534" />
 
 ## CAD
-Keycaps and stabilizers [made from OnShape](https://cad.onshape.com/documents/a47571424b4c814351b0be14/w/b8eb7aa614469a25d340b0cc/e/234056c35592d820598489d4?renderMode=0&uiState=6b23861687423f138abeb704). The stabilizers lie flat on the bottom of the big keys, so they won't shake around)>*
+Keycaps and stabilizers [made from OnShape](https://cad.onshape.com/documents/a47571424b4c814351b0be14/w/b8eb7aa614469a25d340b0cc/e/234056c35592d820598489d4?renderMode=0&uiState=6b23861687423f138abeb704). The stabilizers lie flat on the bottom of the big keys, so they won't shake around. 
 
 <img width="518" height="536" alt="Keycaps" src="https://github.com/user-attachments/assets/9d331a1d-f350-4f82-ab55-b494486f6b9f" />
 
-Stabilizers:
+<img width="499" height="312" alt="Stabilizers Front" src="https://github.com/user-attachments/assets/27cc3835-c67a-4ab7-90b2-0ee16104d3d0" />
+<img width="489" height="255" alt="Stabilizers Back" src="https://github.com/user-attachments/assets/68a25ad7-49df-40b8-81e3-9471296f916f" />
 
-<img width="485" height="355" alt="Stabilizers" src="https://github.com/user-attachments/assets/42c5cd9f-64ba-4aba-a1fe-044fb9d85296" />
+*(PCB board included to show placement, not to be printed)*
+<img width="792" height="508" alt="CAD Overview" src="https://github.com/user-attachments/assets/1dc1d791-50a6-4667-aec9-0af313be2e05" />
 
 
 ## BOM

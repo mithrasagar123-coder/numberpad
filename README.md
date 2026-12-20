@@ -1,33 +1,35 @@
 # Numberpad
 
 ## Overview 
-<img width="418" height="513" alt="Screenshot 2026-11-11 at 12 46 30 PM" src="https://github.com/user-attachments/assets/519b1150-e749-4074-a86f-aa294263a5d7" />
+<img width="461" height="620" alt="Numpad Front" src="https://github.com/user-attachments/assets/5dd168d3-e6e4-4c55-83cb-fdb93916f9e3" />
+
+<img width="485" height="618" alt="Numpad Back" src="https://github.com/user-attachments/assets/c6465891-3c0f-4e1c-8dc7-298edfbe7e91" />
 
 Behold! It is a numerical keypad that one may utilize to transcribe numerals. This splendiferous device will ensure that you can type as many numbers as your heart desires.
 
 I designed this for my Week 5 project of halflife, a 10-week program where you can design and build hardware projects free of cost!
 
 ## Parts
-* XIAO-nRF52840-SMD as the main microcontroller
+* XIAO-nRF52840-SMD as the microcontroller
 * Four test points 
 * 14 standard buttons and 3 big buttons to tap tap tap
 * Diodes to prevent ghosting
 * 3D printing keycaps and stabilizers
 
 ## Schematic
-<img width="955" height="542" alt="Screenshot 2026-11-11 at 12 52 22 PM" src="https://github.com/user-attachments/assets/e1915e45-d639-4e8f-8934-20c1ef555d6c" />
+<img width="955" height="542" alt="Schematic Overview" src="https://github.com/user-attachments/assets/e1915e45-d639-4e8f-8934-20c1ef555d6c" />
 
 ## Board
-<img width="525" height="653" alt="Screenshot 2026-11-11 at 12 52 46 PM" src="https://github.com/user-attachments/assets/e5faf124-5c80-4fe7-b4f8-4eff4f6fca2c" />
+<img width="520" height="631" alt="Board Overview" src="https://github.com/user-attachments/assets/3fb4ecf8-21de-4519-94da-130c418a6534" />
 
 ## CAD
 Keycaps and stabilizers [made from OnShape](https://cad.onshape.com/documents/a47571424b4c814351b0be14/w/b8eb7aa614469a25d340b0cc/e/234056c35592d820598489d4?renderMode=0&uiState=6b23861687423f138abeb704). The stabilizers lie flat on the bottom of the big keys, so they won't shake around)>*
 
-<img width="518" height="536" alt="Screenshot 2026-12-15 at 11 11 09 PM" src="https://github.com/user-attachments/assets/9d331a1d-f350-4f82-ab55-b494486f6b9f" />
+<img width="518" height="536" alt="Keycaps" src="https://github.com/user-attachments/assets/9d331a1d-f350-4f82-ab55-b494486f6b9f" />
 
 Stabilizers:
 
-<img width="485" height="355" alt="Screenshot 2026-12-15 at 11 21 58 PM" src="https://github.com/user-attachments/assets/42c5cd9f-64ba-4aba-a1fe-044fb9d85296" />
+<img width="485" height="355" alt="Stabilizers" src="https://github.com/user-attachments/assets/42c5cd9f-64ba-4aba-a1fe-044fb9d85296" />
 
 
 ## BOM

@@ -30,9 +30,9 @@ Keycaps and stabilizers [made from OnShape](https://cad.onshape.com/documents/a4
 <img width="499" height="312" alt="Stabilizers Front" src="https://github.com/user-attachments/assets/27cc3835-c67a-4ab7-90b2-0ee16104d3d0" />
 <img width="489" height="255" alt="Stabilizers Back" src="https://github.com/user-attachments/assets/68a25ad7-49df-40b8-81e3-9471296f916f" />
 
-*(PCB board included to show placement, not to be printed)*
 <img width="792" height="508" alt="CAD Overview" src="https://github.com/user-attachments/assets/1dc1d791-50a6-4667-aec9-0af313be2e05" />
 
+*(PCB board included to show placement, not to be printed)*
 
 ## BOM
 | Item | Qty | Supplier | Cost/item | Total Cost |

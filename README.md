@@ -28,7 +28,8 @@ Keycaps and stabilizers [made from OnShape](https://cad.onshape.com/documents/a4
 <img width="518" height="536" alt="Keycaps" src="https://github.com/user-attachments/assets/9d331a1d-f350-4f82-ab55-b494486f6b9f" />
 
 <img width="499" height="312" alt="Stabilizers Front" src="https://github.com/user-attachments/assets/27cc3835-c67a-4ab7-90b2-0ee16104d3d0" />
-<img width="489" height="255" alt="Stabilizers Back" src="https://github.com/user-attachments/assets/68a25ad7-49df-40b8-81e3-9471296f916f" />
+<img width="811" height="489" alt="Stabilizers Back" src="https://github.com/user-attachments/assets/4f5e301b-a6ee-4b65-9fc6-5c77f8e2634c" />
+
 
 <img width="792" height="508" alt="CAD Overview" src="https://github.com/user-attachments/assets/1dc1d791-50a6-4667-aec9-0af313be2e05" />
 
